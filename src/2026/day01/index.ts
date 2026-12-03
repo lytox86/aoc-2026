@@ -12,15 +12,20 @@ const solve = (rawInput: string, isPart1: boolean, testName?: string) => {
     console.log("------");
   }
 
-  let total = 0;
+  const counts = new Map<number, number>();
+  for (const line of input) {
+    const id = Number(line);
+    counts.set(id, (counts.get(id) ?? 0) + 1);
+  }
 
-  // Code solution here...
-
-  return total;
+  return [...counts.entries()]
+    .sort((a, b) => (isPart1 ? b[1] - a[1] : a[1] - b[1]))
+    .slice(0, 3)
+    .reduce((product, [id]) => product * id, 1);
 };
 
 const parseInput = (rawInput: string) => {
-  const lines = util.parseLines(rawInput);
+  const lines = util.parseLines(rawInput).filter((line) => line.trim() !== "");
   return lines;
 };
 
@@ -62,16 +67,36 @@ run({
     solution: part1,
   },
   part2: {
-    testsPending: [
+    tests: [
       {
         input: `
-				{testDataPending}
+				57
+				57
+				55
+				57
+				76
+				78
+				57
+				45
+				43
+				78
+				43
+				76
+				43
+				78
+				57
+				45
+				57
+				76
+				43
+				43
+				76
 				`,
-        expected: "{expectedPending}",
+        expected: 193050,
       },
     ],
     solution: part2,
   },
   trimTestInputs: true,
-  onlyTests: true,
+  onlyTests: false,
 });

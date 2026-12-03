@@ -10,15 +10,15 @@
           "title": "Dusty Shed",
           "part1": {
             "solved": false,
-            "result": null,
+            "result": "57062816",
             "attempts": [],
-            "time": null
+            "time": 0.423208
           },
           "part2": {
             "solved": false,
-            "result": null,
+            "result": "163021374",
             "attempts": [],
-            "time": null
+            "time": 0.680292
           }
         },
         {
