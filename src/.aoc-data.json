@@ -37,18 +37,18 @@
           }
         },
         {
-          "title": null,
+          "title": "Foggy Forest",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "292",
             "attempts": [],
-            "time": null
+            "time": 1.371125
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "1021",
             "attempts": [],
-            "time": null
+            "time": 75.077917
           }
         },
         {
