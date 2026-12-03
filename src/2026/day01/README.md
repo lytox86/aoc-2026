@@ -7,9 +7,9 @@ Task description: [link](https://adventofcode.com/2026/day/1)
 ## Results
 
 ```
-Time part 1: -
-Time part 2: -
-Both parts: -
+Time part 1: 0.328ms
+Time part 2: 0.684ms
+Both parts: 1.012ms
 ```
 
 ## Notes

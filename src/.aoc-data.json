@@ -9,31 +9,31 @@
         {
           "title": "Dusty Shed",
           "part1": {
-            "solved": false,
+            "solved": true,
             "result": "57062816",
             "attempts": [],
-            "time": 0.423208
+            "time": 0.3275
           },
           "part2": {
-            "solved": false,
+            "solved": true,
             "result": "163021374",
             "attempts": [],
-            "time": 0.680292
+            "time": 0.684084
           }
         },
         {
-          "title": null,
+          "title": "Fulminating Farmland",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "3773",
             "attempts": [],
-            "time": null
+            "time": 0.109041
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "6151",
             "attempts": [],
-            "time": null
+            "time": 0.14925
           }
         },
         {
