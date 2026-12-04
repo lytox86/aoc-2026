@@ -14,7 +14,7 @@
 [![Day](https://badgen.net/badge/01/%E2%98%85%E2%98%85/green)](day01)
 [![Day](https://badgen.net/badge/02/%E2%98%85%E2%98%85/green)](day02)
 [![Day](https://badgen.net/badge/03/%E2%98%85%E2%98%85/green)](day03)
-![Day](https://badgen.net/badge/04/%E2%98%86%E2%98%86/gray)
+[![Day](https://badgen.net/badge/04/%E2%98%85%E2%98%85/green)](day04)
 ![Day](https://badgen.net/badge/05/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/06/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/07/%E2%98%86%E2%98%86/gray)
@@ -56,10 +56,10 @@ Both parts: 76.449ms
 ```
 
 ```
-Day 04
-Time part 1: -
-Time part 2: -
-Both parts: -
+Day 04 - Perilous Pier
+Time part 1: 2.469ms
+Time part 2: 6.456ms
+Both parts: 8.926ms
 ```
 
 ```
@@ -119,8 +119,8 @@ Both parts: -
 ```
 
 ```
-Total stars: 6/50
-Total time: 77.719ms
+Total stars: 8/50
+Total time: 86.645ms
 ```
 
 <!--/RESULTS-->

@@ -52,18 +52,18 @@
           }
         },
         {
-          "title": null,
+          "title": "Perilous Pier",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "8001",
             "attempts": [],
-            "time": null
+            "time": 2.469375
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "1597",
             "attempts": [],
-            "time": null
+            "time": 6.456334
           }
         },
         {
