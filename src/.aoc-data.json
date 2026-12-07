@@ -84,20 +84,20 @@
         {
           "title": "Obscured Airfield",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "1533",
             "attempts": [],
-            "time": null
+            "time": 4.298417
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "44,37",
             "attempts": [],
-            "time": null
+            "time": 2.738125
           }
         },
         {
-          "title": null,
+          "title": "Lava Flows",
           "part1": {
             "solved": false,
             "result": null,
