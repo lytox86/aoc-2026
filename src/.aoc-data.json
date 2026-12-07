@@ -67,22 +67,22 @@
           }
         },
         {
-          "title": null,
+          "title": "Rhythmic Factory",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "25131",
             "attempts": [],
-            "time": null
+            "time": 0.239584
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "40235559",
             "attempts": [],
-            "time": null
+            "time": 12.477417
           }
         },
         {
-          "title": null,
+          "title": "Obscured Airfield",
           "part1": {
             "solved": false,
             "result": null,
