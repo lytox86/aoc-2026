@@ -12,13 +12,13 @@
             "solved": true,
             "result": "57062816",
             "attempts": [],
-            "time": 0.3275
+            "time": 0.339375
           },
           "part2": {
             "solved": true,
             "result": "163021374",
             "attempts": [],
-            "time": 0.684084
+            "time": 1.292875
           }
         },
         {
@@ -57,13 +57,13 @@
             "solved": true,
             "result": "8001",
             "attempts": [],
-            "time": 2.469375
+            "time": 2.245041
           },
           "part2": {
             "solved": true,
             "result": "1597",
             "attempts": [],
-            "time": 6.456334
+            "time": 5.817917
           }
         },
         {
@@ -72,13 +72,13 @@
             "solved": true,
             "result": "25131",
             "attempts": [],
-            "time": 0.239584
+            "time": 0.136042
           },
           "part2": {
             "solved": true,
             "result": "40235559",
             "attempts": [],
-            "time": 12.477417
+            "time": 19.178375
           }
         },
         {
@@ -87,28 +87,28 @@
             "solved": true,
             "result": "1533",
             "attempts": [],
-            "time": 4.298417
+            "time": 4.52325
           },
           "part2": {
             "solved": true,
             "result": "44,37",
             "attempts": [],
-            "time": 2.738125
+            "time": 3.019084
           }
         },
         {
           "title": "Lava Flows",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "11866,13526",
             "attempts": [],
-            "time": null
+            "time": 5.981416
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "14335,14975",
             "attempts": [],
-            "time": null
+            "time": 28.564542
           }
         },
         {

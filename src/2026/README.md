@@ -17,7 +17,7 @@
 [![Day](https://badgen.net/badge/04/%E2%98%85%E2%98%85/green)](day04)
 [![Day](https://badgen.net/badge/05/%E2%98%85%E2%98%85/green)](day05)
 [![Day](https://badgen.net/badge/06/%E2%98%85%E2%98%85/green)](day06)
-![Day](https://badgen.net/badge/07/%E2%98%86%E2%98%86/gray)
+[![Day](https://badgen.net/badge/07/%E2%98%85%E2%98%85/green)](day07)
 ![Day](https://badgen.net/badge/08/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/09/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/10/%E2%98%86%E2%98%86/gray)
@@ -36,9 +36,9 @@ _Click a badge to go to the specific day._
 
 ```
 Day 01 - Dusty Shed
-Time part 1: 0.328ms
-Time part 2: 0.684ms
-Both parts: 1.012ms
+Time part 1: 0.339ms
+Time part 2: 1.293ms
+Both parts: 1.632ms
 ```
 
 ```
@@ -57,30 +57,30 @@ Both parts: 76.449ms
 
 ```
 Day 04 - Perilous Pier
-Time part 1: 2.469ms
-Time part 2: 6.456ms
-Both parts: 8.926ms
+Time part 1: 2.245ms
+Time part 2: 5.818ms
+Both parts: 8.063ms
 ```
 
 ```
 Day 05 - Rhythmic Factory
-Time part 1: 0.24ms
-Time part 2: 12.477ms
-Both parts: 12.717ms
+Time part 1: 0.136ms
+Time part 2: 19.178ms
+Both parts: 19.314ms
 ```
 
 ```
 Day 06 - Obscured Airfield
-Time part 1: 4.298ms
-Time part 2: 2.738ms
-Both parts: 7.037ms
+Time part 1: 4.523ms
+Time part 2: 3.019ms
+Both parts: 7.542ms
 ```
 
 ```
 Day 07 - Lava Flows
-Time part 1: -
-Time part 2: -
-Both parts: -
+Time part 1: 5.981ms
+Time part 2: 28.565ms
+Both parts: 34.546ms
 ```
 
 ```
@@ -119,8 +119,8 @@ Both parts: -
 ```
 
 ```
-Total stars: 12/50
-Total time: 106.398ms
+Total stars: 14/50
+Total time: 147.805ms
 ```
 
 <!--/RESULTS-->
