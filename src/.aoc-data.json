@@ -112,18 +112,18 @@
           }
         },
         {
-          "title": null,
+          "title": "Word Pass",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "tbqvkptbqjfqvftb",
             "attempts": [],
-            "time": null
+            "time": 0.020917
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "fkpttfvqjfkpqbqj",
             "attempts": [],
-            "time": null
+            "time": 0.020125
           }
         },
         {
