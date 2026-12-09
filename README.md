@@ -10,7 +10,7 @@
 
 <!--SOLUTIONS-->
 
-[![Year](https://badgen.net/badge/2026/★★★★★★★★⭒⭒⭒⭒/gray?icon=typescript&labelColor=blue&scale=1.3)](src/2026)  
+[![Year](https://badgen.net/badge/2026/★★★★★★★★★⭒⭒⭒/gray?icon=typescript&labelColor=blue&scale=1.3)](src/2026)  
 
 <!--/SOLUTIONS-->
 
@@ -44,8 +44,8 @@ npm start 2023 1
 
 ```
 Year 2026
-Total stars: 16/50
-Total time: 147.846ms
+Total stars: 18/50
+Total time: 183.959ms
 ```
 
 <!--/RESULTS-->

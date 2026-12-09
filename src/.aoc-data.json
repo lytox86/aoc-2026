@@ -127,18 +127,18 @@
           }
         },
         {
-          "title": null,
+          "title": "Peaceful Parlor",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "8027335701",
             "attempts": [],
-            "time": null
+            "time": 18.09225
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "8736555205",
             "attempts": [],
-            "time": null
+            "time": 18.020875
           }
         },
         {
