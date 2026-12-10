@@ -142,18 +142,18 @@
           }
         },
         {
-          "title": null,
+          "title": "Icy Expanse",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "37190016000",
             "attempts": [],
-            "time": null
+            "time": 2.969875
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "695520000",
             "attempts": [],
-            "time": null
+            "time": 218.272417
           }
         },
         {

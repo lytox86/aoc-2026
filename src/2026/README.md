@@ -20,7 +20,7 @@
 [![Day](https://badgen.net/badge/07/%E2%98%85%E2%98%85/green)](day07)
 [![Day](https://badgen.net/badge/08/%E2%98%85%E2%98%85/green)](day08)
 [![Day](https://badgen.net/badge/09/%E2%98%85%E2%98%85/green)](day09)
-![Day](https://badgen.net/badge/10/%E2%98%86%E2%98%86/gray)
+[![Day](https://badgen.net/badge/10/%E2%98%85%E2%98%85/green)](day10)
 ![Day](https://badgen.net/badge/11/%E2%98%86%E2%98%86/gray)
 ![Day](https://badgen.net/badge/12/%E2%98%86%E2%98%86/gray)
 
@@ -98,10 +98,10 @@ Both parts: 36.113ms
 ```
 
 ```
-Day 10
-Time part 1: -
-Time part 2: -
-Both parts: -
+Day 10 - Icy Expanse
+Time part 1: 2.97ms
+Time part 2: 218.272ms
+Both parts: 221.242ms
 ```
 
 ```
@@ -119,8 +119,8 @@ Both parts: -
 ```
 
 ```
-Total stars: 18/50
-Total time: 183.959ms
+Total stars: 20/50
+Total time: 405.202ms
 ```
 
 <!--/RESULTS-->
