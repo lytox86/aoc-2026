@@ -157,18 +157,18 @@
           }
         },
         {
-          "title": null,
+          "title": "Sprawling Warehouse",
           "part1": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "5680816",
             "attempts": [],
-            "time": null
+            "time": 0.088792
           },
           "part2": {
-            "solved": false,
-            "result": null,
+            "solved": true,
+            "result": "170447164030312",
             "attempts": [],
-            "time": null
+            "time": 211.114042
           }
         },
         {

@@ -21,7 +21,7 @@
 [![Day](https://badgen.net/badge/08/%E2%98%85%E2%98%85/green)](day08)
 [![Day](https://badgen.net/badge/09/%E2%98%85%E2%98%85/green)](day09)
 [![Day](https://badgen.net/badge/10/%E2%98%85%E2%98%85/green)](day10)
-![Day](https://badgen.net/badge/11/%E2%98%86%E2%98%86/gray)
+[![Day](https://badgen.net/badge/11/%E2%98%85%E2%98%85/green)](day11)
 ![Day](https://badgen.net/badge/12/%E2%98%86%E2%98%86/gray)
 
 <!--/SOLUTIONS-->
@@ -105,10 +105,10 @@ Both parts: 221.242ms
 ```
 
 ```
-Day 11
-Time part 1: -
-Time part 2: -
-Both parts: -
+Day 11 - Sprawling Warehouse
+Time part 1: 0.089ms
+Time part 2: 211.114ms
+Both parts: 211.203ms
 ```
 
 ```
@@ -119,8 +119,8 @@ Both parts: -
 ```
 
 ```
-Total stars: 20/50
-Total time: 405.202ms
+Total stars: 22/50
+Total time: 616.405ms
 ```
 
 <!--/RESULTS-->
