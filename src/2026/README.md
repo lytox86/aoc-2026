@@ -22,7 +22,7 @@
 [![Day](https://badgen.net/badge/09/%E2%98%85%E2%98%85/green)](day09)
 [![Day](https://badgen.net/badge/10/%E2%98%85%E2%98%85/green)](day10)
 [![Day](https://badgen.net/badge/11/%E2%98%85%E2%98%85/green)](day11)
-![Day](https://badgen.net/badge/12/%E2%98%86%E2%98%86/gray)
+[![Day](https://badgen.net/badge/12/%E2%98%85%E2%98%85/green)](day12)
 
 <!--/SOLUTIONS-->
 
@@ -112,15 +112,15 @@ Both parts: 211.203ms
 ```
 
 ```
-Day 12
-Time part 1: -
+Day 12 - Unfathomable Workshop
+Time part 1: 197.067ms
 Time part 2: -
-Both parts: -
+Both parts: 197.067ms
 ```
 
 ```
-Total stars: 22/50
-Total time: 616.405ms
+Total stars: 24/50
+Total time: 813.472ms
 ```
 
 <!--/RESULTS-->
